@@ -1,0 +1,15 @@
+You first need to install the following dependencies:
+
+- TensorFlow
+- OpenCV
+- NumPy
+- Pandas
+- MatPlotLib
+- Seaborn
+- Pillow
+
+You can use this command to install the required dependencies:
+
+```
+pip install tensorflow opencv-python scikit-learn numpy pandas matplotlib seaborn streamlit
+```
